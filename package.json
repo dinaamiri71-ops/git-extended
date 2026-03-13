@@ -1,15 +1,14 @@
-json
 {
-  "name": "git-extended",
-  "version": "1.0.0",
-  "description": "Git repo for educational purposes ",
-  "main": "index.js",o
-
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.27.0"
+    "name": "git-extended",
+    "version": "1.0.0",
+    "description": "Git repo for educational purposes",
+    "main": "index.js",
+    "repository": "git@github.com:dinaamiri71-ops/git-extended.git",
+    "author": "dinaamiri71 <dinaamiri71@gmail.com>",
+    "license": "CC-BY-4.0",
+    "config": {
+        "commitizen": {
+            "path": "cz-conventional-changelog"
+        }
+    }
 }
